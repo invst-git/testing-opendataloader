@@ -1,0 +1,702 @@
+{
+  "file name" : "1__Harman.pdf",
+  "number of pages" : 2,
+  "author" : null,
+  "title" : null,
+  "creation date" : "D:20260426042700Z",
+  "modification date" : "D:20260426042700Z",
+  "kids" : [ {
+    "type" : "heading",
+    "id" : 6,
+    "level" : "Doctitle",
+    "page number" : 1,
+    "bounding box" : [ 46.8, 723.108, 147.485, 754.241 ],
+    "heading level" : 1,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 24.787,
+    "text color" : "[1.0]",
+    "content" : "INVOICE"
+  }, {
+    "type" : "heading",
+    "id" : 7,
+    "level" : "Subtitle",
+    "page number" : 1,
+    "bounding box" : [ 46.8, 707.102, 181.468, 724.863 ],
+    "heading level" : 3,
+    "font" : "NimbusSanL-Regu",
+    "font size" : 14.346,
+    "text color" : "[1.0]",
+    "content" : "Harman International"
+  }, {
+    "type" : "paragraph",
+    "id" : 8,
+    "page number" : 1,
+    "bounding box" : [ 46.8, 681.254, 478.509, 707.136 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 9.963,
+    "text color" : "[1.0]",
+    "content" : "400 Atlantic Street, Stamford, CT 06901, USA — harman@int.com — +1 (555) 123-4567 Tax ID: 201-1029201"
+  }, {
+    "type" : "paragraph",
+    "id" : 10,
+    "page number" : 1,
+    "bounding box" : [ 52.777, 606.843, 514.124, 637.075 ],
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Bill To Invoice Details Purchase Order Match The Matching Company Invoice No.: HARM-INV-"
+  }, {
+    "type" : "paragraph",
+    "id" : 14,
+    "page number" : 1,
+    "bounding box" : [ 398.378, 593.294, 559.223, 620.588 ],
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "PO No.: PO-HARMAN20260426-001"
+  }, {
+    "type" : "paragraph",
+    "id" : 13,
+    "page number" : 1,
+    "bounding box" : [ 225.577, 593.294, 295.93, 606.996 ],
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "20260426-001"
+  }, {
+    "type" : "paragraph",
+    "id" : 15,
+    "page number" : 1,
+    "bounding box" : [ 52.777, 560.474, 559.221, 590.509 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Accounts Payable Department Invoice Date: Apr 26, 2026 PO Cap: $50,000.00 USD United States Due Date: May 26, 2026 Match Type: Exact amount and"
+  }, {
+    "type" : "paragraph",
+    "id" : 16,
+    "page number" : 1,
+    "bounding box" : [ 398.378, 546.925, 431.454, 560.43 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "vendor"
+  }, {
+    "type" : "heading",
+    "id" : 17,
+    "level" : "Subtitle",
+    "page number" : 1,
+    "bounding box" : [ 46.8, 510.087, 135.161, 525.102 ],
+    "heading level" : 4,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 11.955,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Line Item Detail"
+  }, {
+    "type" : "heading",
+    "id" : 19,
+    "level" : "Subtitle",
+    "page number" : 1,
+    "bounding box" : [ 52.777, 450.333, 559.223, 493.875 ],
+    "heading level" : 5,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[1.0]",
+    "content" : "SKU Description Qty UOM Unit Price Line Total HARMANNTE-50000"
+  }, {
+    "type" : "paragraph",
+    "id" : 25,
+    "page number" : 1,
+    "bounding box" : [ 132.127, 463.883, 559.218, 477.388 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Harman Kardon Aura Studio 5 1.0000 EA $50,000.00 $50,000.00"
+  }, {
+    "type" : "heading",
+    "id" : 26,
+    "level" : "Subtitle",
+    "page number" : 1,
+    "bounding box" : [ 46.8, 372.147, 138.578, 385.849 ],
+    "heading level" : 5,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Service Summary"
+  }, {
+    "type" : "paragraph",
+    "id" : 27,
+    "page number" : 1,
+    "bounding box" : [ 46.8, 313.209, 342.295, 367.361 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.41962, 0.44707, 0.50195]",
+    "content" : "Services were completed under the scope authorized by POHARMAN-20260426-001. This invoice consolidates all approved work into a single not-to-exceed billing line. No freight, surcharge, or additional taxable amount is included."
+  }, {
+    "type" : "paragraph",
+    "id" : 28,
+    "page number" : 1,
+    "bounding box" : [ 389.735, 358.017, 559.219, 421.112 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Subtotal $50,000.00 Tax $0.00 Shipping $0.00 Adjustments $0.00"
+  }, {
+    "type" : "heading",
+    "id" : 30,
+    "level" : "Subtitle",
+    "page number" : 1,
+    "bounding box" : [ 389.735, 335.769, 559.224, 349.471 ],
+    "heading level" : 5,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Amount Due $50,000.00"
+  }, {
+    "type" : "table",
+    "id" : 32,
+    "level" : "1",
+    "page number" : 1,
+    "bounding box" : [ 46.8, 190.299, 565.201, 287.693 ],
+    "number of rows" : 2,
+    "number of columns" : 2,
+    "rows" : [ {
+      "type" : "table row",
+      "row number" : 1,
+      "cells" : [ {
+        "type" : "table cell",
+        "page number" : 1,
+        "bounding box" : [ 46.999, 270.566, 306.0, 287.295 ],
+        "row number" : 1,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 1,
+          "page number" : 1,
+          "bounding box" : [ 53.176, 272.375, 144.725, 286.077 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Vendor Validation"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 1,
+        "bounding box" : [ 306.0, 270.566, 565.002, 287.295 ],
+        "row number" : 1,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 2,
+          "page number" : 1,
+          "bounding box" : [ 312.177, 272.375, 407.893, 286.077 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Amount Validation"
+        } ]
+      } ]
+    }, {
+      "type" : "table row",
+      "row number" : 2,
+      "cells" : [ {
+        "type" : "table cell",
+        "page number" : 1,
+        "bounding box" : [ 46.999, 190.698, 306.0, 270.566 ],
+        "row number" : 2,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 3,
+          "page number" : 1,
+          "bounding box" : [ 53.176, 192.548, 299.82, 269.192 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Vendor Name: Harman International Vendor Tax ID: 201-1029201 Contact Email: harman@int.com Address: 400 Atlantic Street, Stamford, CT 06901, USA"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 1,
+        "bounding box" : [ 306.0, 190.698, 565.002, 270.566 ],
+        "row number" : 2,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 12,
+          "page number" : 1,
+          "bounding box" : [ 312.177, 206.097, 510.854, 269.192 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Invoice Total: $50,000.00 USD PO Authorized Amount: $50,000.00 USD Variance: $0.00 Result: Within PO cap"
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "paragraph",
+    "id" : 33,
+    "page number" : 1,
+    "bounding box" : [ 46.8, 43.961, 154.805, 56.294 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 9.963,
+    "text color" : "[0.41962, 0.44707, 0.50195]",
+    "content" : "Continued on next page."
+  }, {
+    "type" : "footer",
+    "id" : 34,
+    "page number" : 1,
+    "bounding box" : [ 514.641, 14.073, 565.201, 26.406 ],
+    "kids" : [ {
+      "type" : "heading",
+      "id" : 3,
+      "page number" : 1,
+      "bounding box" : [ 514.641, 14.073, 565.201, 26.406 ],
+      "heading level" : 6,
+      "font" : "NimbusSanL-Regu",
+      "font size" : 9.963,
+      "text color" : "[0.0]",
+      "content" : "Page 1 of 2"
+    } ]
+  }, {
+    "type" : "heading",
+    "id" : 36,
+    "level" : "Subtitle",
+    "page number" : 2,
+    "bounding box" : [ 46.8, 729.248, 190.291, 747.267 ],
+    "heading level" : 2,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 14.346,
+    "text color" : "[1.0]",
+    "content" : "Harman International"
+  }, {
+    "type" : "paragraph",
+    "id" : 37,
+    "page number" : 2,
+    "bounding box" : [ 46.8, 717.264, 455.416, 729.597 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 9.963,
+    "text color" : "[1.0]",
+    "content" : "Invoice HARM-INV-20260426-001 — PO-HARMAN-20260426-001 — Page 2 Detail"
+  }, {
+    "type" : "heading",
+    "id" : 38,
+    "level" : "Subtitle",
+    "page number" : 2,
+    "bounding box" : [ 46.8, 663.283, 295.552, 678.298 ],
+    "heading level" : 4,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 11.955,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Supporting Detail and Payment Instructions"
+  }, {
+    "type" : "table",
+    "id" : 39,
+    "level" : "2",
+    "page number" : 2,
+    "bounding box" : [ 46.8, 488.897, 565.201, 655.392 ],
+    "number of rows" : 2,
+    "number of columns" : 2,
+    "rows" : [ {
+      "type" : "table row",
+      "row number" : 1,
+      "cells" : [ {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 46.999, 638.265, 204.504, 654.994 ],
+        "row number" : 1,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 1,
+          "page number" : 2,
+          "bounding box" : [ 53.176, 640.074, 120.234, 653.776 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Control Field"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 204.504, 638.265, 565.002, 654.994 ],
+        "row number" : 1,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 2,
+          "page number" : 2,
+          "bounding box" : [ 210.681, 640.074, 239.132, 653.776 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Value"
+        } ]
+      } ]
+    }, {
+      "type" : "table row",
+      "row number" : 2,
+      "cells" : [ {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 46.999, 489.296, 204.504, 638.265 ],
+        "row number" : 2,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 3,
+          "page number" : 2,
+          "bounding box" : [ 53.176, 491.146, 164.416, 636.891 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Invoice Number Invoice Date Due Date Payment Terms Currency Referenced PO Authorized PO Amount Invoice Amount Remaining Variance"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 204.504, 489.296, 565.002, 638.265 ],
+        "row number" : 2,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 5,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 623.386, 337.728, 636.891 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "HARM-INV-20260426-001"
+        }, {
+          "type" : "paragraph",
+          "id" : 8,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 606.856, 273.147, 620.361 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Apr 26, 2026"
+        }, {
+          "type" : "paragraph",
+          "id" : 11,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 590.326, 276.452, 603.831 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "May 26, 2026"
+        }, {
+          "type" : "paragraph",
+          "id" : 14,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 573.796, 242.819, 587.301 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Net 30"
+        }, {
+          "type" : "paragraph",
+          "id" : 17,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 557.266, 233.71, 570.771 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "USD"
+        }, {
+          "type" : "paragraph",
+          "id" : 20,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 540.736, 351.332, 554.241 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "PO-HARMAN-20260426-001"
+        }, {
+          "type" : "paragraph",
+          "id" : 23,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 210.681, 491.146, 265.27, 537.711 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "$50,000.00 $50,000.00 $0.00"
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "heading",
+    "id" : 40,
+    "level" : "Subtitle",
+    "page number" : 2,
+    "bounding box" : [ 46.8, 454.994, 171.066, 468.696 ],
+    "heading level" : 5,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Remittance Instructions"
+  }, {
+    "type" : "paragraph",
+    "id" : 41,
+    "page number" : 2,
+    "bounding box" : [ 46.8, 396.055, 295.626, 450.208 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.41962, 0.44707, 0.50195]",
+    "content" : "Please remit payment according to the approved vendor payment profile on file. Include invoice number HARM-INV- 20260426-001 and PO number POHARMAN-20260426-001 in the payment reference."
+  }, {
+    "type" : "heading",
+    "id" : 42,
+    "level" : "Subtitle",
+    "page number" : 2,
+    "bounding box" : [ 326.733, 454.994, 406.697, 468.696 ],
+    "heading level" : 5,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Approval Notes"
+  }, {
+    "type" : "paragraph",
+    "id" : 43,
+    "page number" : 2,
+    "bounding box" : [ 326.733, 396.055, 565.206, 450.208 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.41962, 0.44707, 0.50195]",
+    "content" : "This invoice is submitted as a capped billing request against the approved purchase order. The total invoice amount equals the PO amount and does not exceed the authorized threshold."
+  }, {
+    "type" : "table",
+    "id" : 44,
+    "level" : "3",
+    "page number" : 2,
+    "bounding box" : [ 46.8, 270.258, 565.201, 370.633 ],
+    "number of rows" : 2,
+    "number of columns" : 3,
+    "rows" : [ {
+      "type" : "table row",
+      "row number" : 1,
+      "cells" : [ {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 46.999, 353.506, 219.666, 370.235 ],
+        "row number" : 1,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 29,
+          "page number" : 2,
+          "bounding box" : [ 53.176, 355.315, 125.994, 369.017 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Review Check"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 219.666, 353.506, 392.334, 370.235 ],
+        "row number" : 1,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 30,
+          "page number" : 2,
+          "bounding box" : [ 225.843, 355.315, 305.829, 369.017 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Expected Value"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 392.334, 353.506, 565.002, 370.235 ],
+        "row number" : 1,
+        "column number" : 3,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 31,
+          "page number" : 2,
+          "bounding box" : [ 398.511, 355.315, 466.824, 369.017 ],
+          "font" : "NimbusSanL-Bold",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Invoice Value"
+        } ]
+      } ]
+    }, {
+      "type" : "table row",
+      "row number" : 2,
+      "cells" : [ {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 46.999, 270.656, 219.666, 353.506 ],
+        "row number" : 2,
+        "column number" : 1,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 32,
+          "page number" : 2,
+          "bounding box" : [ 53.176, 272.506, 140.962, 352.131 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Vendor Name Tax ID PO Number Currency Maximum Amount"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 219.666, 270.656, 392.334, 353.506 ],
+        "row number" : 2,
+        "column number" : 2,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 38,
+          "page number" : 2,
+          "bounding box" : [ 225.843, 272.506, 366.494, 352.131 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Harman International 201-1029201 PO-HARMAN-20260426-001 USD $50,000.00"
+        } ]
+      }, {
+        "type" : "table cell",
+        "page number" : 2,
+        "bounding box" : [ 392.334, 270.656, 565.002, 353.506 ],
+        "row number" : 2,
+        "column number" : 3,
+        "row span" : 1,
+        "column span" : 1,
+        "kids" : [ {
+          "type" : "paragraph",
+          "id" : 40,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 398.511, 338.626, 500.915, 352.131 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "Harman International"
+        }, {
+          "type" : "paragraph",
+          "id" : 43,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 398.511, 322.096, 462.798, 335.601 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "201-1029201"
+        }, {
+          "type" : "paragraph",
+          "id" : 46,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 398.511, 305.566, 539.162, 319.071 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "PO-HARMAN-20260426-001"
+        }, {
+          "type" : "paragraph",
+          "id" : 49,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 398.511, 289.036, 421.54, 302.541 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "USD"
+        }, {
+          "type" : "paragraph",
+          "id" : 52,
+          "level" : "1",
+          "page number" : 2,
+          "bounding box" : [ 398.511, 272.506, 453.1, 286.011 ],
+          "font" : "NimbusSanL-Regu",
+          "font size" : 10.909,
+          "text color" : "[0.12158, 0.16078, 0.2157]",
+          "content" : "$50,000.00"
+        } ]
+      } ]
+    } ]
+  }, {
+    "type" : "heading",
+    "id" : 45,
+    "level" : "Subtitle",
+    "page number" : 2,
+    "bounding box" : [ 46.8, 232.629, 110.662, 246.331 ],
+    "heading level" : 5,
+    "font" : "NimbusSanL-Bold",
+    "font size" : 10.909,
+    "text color" : "[0.12158, 0.16078, 0.2157]",
+    "content" : "Certification"
+  }, {
+    "type" : "paragraph",
+    "id" : 46,
+    "page number" : 2,
+    "bounding box" : [ 46.8, 187.24, 565.2, 227.843 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 10.909,
+    "text color" : "[0.41962, 0.44707, 0.50195]",
+    "content" : "Harman International certifies that the above invoice reflects authorized services and goods provided under the referenced purchase order. The invoice total has been reviewed against the not-to-exceed amount and is submitted at exactly the approved cap with no additional charges."
+  }, {
+    "type" : "paragraph",
+    "id" : 47,
+    "page number" : 2,
+    "bounding box" : [ 83.124, 55.916, 526.111, 68.249 ],
+    "font" : "NimbusSanL-Regu",
+    "font size" : 9.963,
+    "text color" : "[0.41962, 0.44707, 0.50195]",
+    "content" : "Harman International — 400 Atlantic Street, Stamford, CT 06901, USA — harman@int.com"
+  }, {
+    "type" : "footer",
+    "id" : 48,
+    "page number" : 2,
+    "bounding box" : [ 514.641, 14.073, 565.201, 26.406 ],
+    "kids" : [ {
+      "type" : "heading",
+      "id" : 4,
+      "page number" : 2,
+      "bounding box" : [ 514.641, 14.073, 565.201, 26.406 ],
+      "heading level" : 6,
+      "font" : "NimbusSanL-Regu",
+      "font size" : 9.963,
+      "text color" : "[0.0]",
+      "content" : "Page 2 of 2"
+    } ]
+  } ]
+}
